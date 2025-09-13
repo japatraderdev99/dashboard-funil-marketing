@@ -1,0 +1,153 @@
+{
+  "persona": {
+    "id": "persona_smart_iniciante",
+    "nome": "Empresário Smart - Iniciante Digital",
+    "categoria": "posicionamento_marca",
+    "prioridade": "alta",
+    "versao": "2025.1",
+    "metadata": {
+      "data_criacao": "2024-12-19",
+      "autor": "F5 Estratégia - Reestruturação",
+      "tags": ["smart", "iniciante", "google_ads", "porta_entrada", "fase_f1_f2"],
+      "publico_alvo": "pequenos_empresarios",
+      "jornada_ideal": "F1_implementacao → F2_validacao"
+    }
+  },
+  "perfil_demografico": {
+    "idade": "25-45 anos",
+    "cargo": "Proprietário/Sócio",
+    "estrutura_empresa": "Até 5 funcionários",
+    "faturamento_mensal": "Até R$ 50.000",
+    "investimento_marketing": "Até R$ 2.000/mês",
+    "tipo_negocio": "Empresa familiar, prestador de serviços, pequeno comércio",
+    "localizacao": "Interior e periferias de grandes centros",
+    "escolaridade": "Ensino médio a superior incompleto"
+  },
+  "perfil_comportamental": {
+    "urgencia": "Resultados imediatos (30 dias)",
+    "estilo_decisao": "Intuitivo, baseado em confiança",
+    "canais_pesquisa": "Google, WhatsApp, indicações",
+    "horario_ativo": "Manhã e final de tarde",
+    "dispositivo_principal": "Celular",
+    "nivel_conhecimento_digital": "Básico a intermediário",
+    "resistencias": ["Complexidade técnica", "Investimento alto", "Processos longos"]
+  },
+  "dores_principais": {
+    "financeiras": [
+      "Pressão por faturamento imediato",
+      "Fluxo de caixa irregular",
+      "Dificuldade para investir sem garantia de retorno",
+      "Dependência de vendas por indicação",
+      "Margem apertada que limita investimentos"
+    ],
+    "operacionais": [
+      "Falta de estrutura de marketing",
+      "Ausência de processos definidos",
+      "Gestão baseada em intuição",
+      "Sobrecarga do proprietário",
+      "Dificuldade para medir resultados"
+    ],
+    "digitais": [
+      "Desconfiança em agências",
+      "Não sabe por onde começar no digital",
+      "Medo de ser enganado",
+      "Dificuldade para entender métricas",
+      "Experiências ruins anteriores"
+    ],
+    "competitivas": [
+      "Concorrentes com mais estrutura",
+      "Dificuldade para se destacar",
+      "Preço como único diferencial",
+      "Limitação geográfica de atuação"
+    ]
+  },
+  "posicionamento_f5": {
+    "proposta_valor": "A F5 torna o marketing digital simples e acessível para pequenos empresários que precisam de resultados rápidos e previsíveis, sem complicação ou investimento alto",
+    "diferencial_principal": "Produto de entrada especializado em Google Ads com implementação em 5 dias e suporte simplificado",
+    "promessa_core": "Primeiros leads qualificados em 1 semana, ROI visível em 30 dias",
+    "tom_comunicacao": "Simples, direto, acolhedor, sem jargões técnicos",
+    "arquetipo_aplicado": "Mentor + Protetor"
+  },
+  "comunicacao_estrategica": {
+    "linguagem": {
+      "palavras_chave": ["simples", "rápido", "garantido", "sem enrolação", "resultados reais"],
+      "evitar": ["complexo", "estratégico", "longo prazo", "investimento alto", "termos técnicos"],
+      "tom": "Informal, acolhedor, encorajador",
+      "estilo": "Conversa de igual para igual, linguagem do dia a dia"
+    },
+    "argumentos_venda": [
+      "Google Ads é onde seu cliente procura quando quer comprar",
+      "Implementação em 5 dias, resultados visíveis em 1 semana",
+      "Investimento controlado: R$ 1.497/mês",
+      "Sem complicação: foco só no que funciona",
+      "Acompanhamento por WhatsApp no horário comercial"
+    ],
+    "objecoes_principais": {
+      "preco": "Comparado ao que você gasta com outras coisas que não geram resultado, R$ 1.497 é o que você investe para ter leads todos os dias",
+      "confianca": "Já ajudamos mais de 3.000 empresas iguais à sua. Começamos pequeno e simples, igual você está fazendo",
+      "resultados": "No Google Ads você só paga quando alguém clica interessado. Não é aposta, é certeza de que quem clica tem interesse",
+      "tempo": "Em 5 dias está funcionando. Não precisa esperar meses para ver resultado"
+    }
+  },
+  "jornada_evolucao": {
+    "fase_atual": "F1 - Implementação",
+    "objetivo_imediato": "Validar que marketing digital funciona para o negócio",
+    "marcos_evolucao": {
+      "30_dias": "Primeiros leads chegando diariamente",
+      "60_dias": "ROI positivo comprovado",
+      "90_dias": "Processo de vendas mais organizado",
+      "180_dias": "Pronto para evolução para Pro (F2→F3)"
+    },
+    "sinais_upgrade": [
+      "Consegue investir mais de R$ 2.000/mês em mídia",
+      "Quer expandir para outras plataformas",
+      "Precisa de mais estrutura (CRM, landing pages)",
+      "Time comercial crescendo",
+      "Demanda por métricas mais detalhadas"
+    ]
+  },
+  "cases_inspiracao": [
+    {
+      "empresa": "Thiago Gás",
+      "resultado": "ROI 22x investindo R$ 2k/mês",
+      "aprendizado": "Google Ads funciona para serviços locais"
+    },
+    {
+      "empresa": "Visual Sacadas", 
+      "resultado": "Dominou F1 em 6 meses, evoluiu para Pro",
+      "aprendizado": "Base sólida permite crescimento"
+    },
+    {
+      "empresa": "Eletroliga",
+      "resultado": "100-130 leads/mês investindo R$ 2k",
+      "aprendizado": "Volume de leads pode transformar negócio"
+    }
+  ],
+  "diretrizes_campanhas": {
+    "canais_principais": ["Google Ads (pesquisa)", "WhatsApp Business", "Google Meu Negócio"],
+    "tipos_conteudo": [
+      "Depoimentos de casos similares",
+      "Explicações simples sobre Google Ads",
+      "Calculadoras de ROI",
+      "Comparativos antes/depois",
+      "Vídeos curtos do Fernando"
+    ],
+    "cta_principal": "Quero começar agora",
+    "urgencia": "Vagas limitadas para implementação em 5 dias",
+    "social_proof": "Mais de 3.000 empresas já começaram conosco"
+  },
+  "kpis_sucesso": {
+    "comercial": {
+      "taxa_conversao_esperada": "35-40%",
+      "ciclo_vendas": "3-5 dias",
+      "ticket_medio": "R$ 1.497",
+      "churn_meta": "<8% em 90 dias"
+    },
+    "cliente": {
+      "tempo_implementacao": "5 dias",
+      "primeiros_leads": "7 dias",
+      "roi_positivo": "30 dias",
+      "satisfacao_nps": ">8.0"
+    }
+  }
+} 

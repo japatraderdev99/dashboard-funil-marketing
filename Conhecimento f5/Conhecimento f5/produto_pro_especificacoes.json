@@ -1,0 +1,236 @@
+{
+  "produto": {
+    "id": "produto_pro_crescimento",
+    "nome": "F5 Pro - Aceleração Estruturada",
+    "categoria": "produtos_f5",
+    "prioridade": "alta",
+    "versao": "2025.1",
+    "metadata": {
+      "data_criacao": "2024-12-19",
+      "autor": "F5 Estratégia - Reestruturação",
+      "tags": ["pro", "crescimento", "integracao", "estruturacao", "consultivo"],
+      "objetivo": "Estruturação e aceleração do crescimento digital",
+      "publico_alvo": "empresarios_crescimento_pme"
+    }
+  },
+  "posicionamento_produto": {
+    "conceito_principal": "Crescimento estruturado e previsível",
+    "proposta_valor": "Estrutura e acelera o crescimento de PMEs através de marketing digital integrado que gera previsibilidade e escala sustentável",
+    "diferencial_unico": "Metodologia CHAVI completa + acompanhamento consultivo especializado",
+    "promessa_central": "Funil estruturado e crescimento previsível em 60 dias",
+    "posicionamento_vs_concorrencia": "Mais estruturado que Smart, mais acessível que Prime"
+  },
+  "variantes_produto": {
+    "pro_consolidado": {
+      "valor": "R$ 4.497/mês",
+      "foco": "Google + Meta + YouTube",
+      "publico": "Faturamento R$ 50-150k/mês",
+      "investimento_minimo_midia": "R$ 3.000/mês",
+      "tempo_implementacao": "10-15 dias"
+    },
+    "pro_avancado": {
+      "valor": "R$ 6.997/mês",
+      "foco": "Todas plataformas + BI básico",
+      "publico": "Faturamento R$ 150-300k/mês", 
+      "investimento_minimo_midia": "R$ 5.000/mês",
+      "tempo_implementacao": "15-20 dias"
+    }
+  },
+  "escopo_detalhado": {
+    "incluido_sempre": [
+      "Gestor de projetos dedicado",
+      "Consultoria semanal estratégica (1h)",
+      "CRM básico configurado e integrado",
+      "2 landing pages otimizadas",
+      "25-40 criativos mensais profissionais",
+      "Relatórios gerenciais semanais",
+      "Otimização bi-semanal das campanhas",
+      "Suporte prioritário Pro"
+    ],
+    "pro_consolidado_inclui": [
+      "Google Ads completo (pesquisa, display, shopping, YouTube)",
+      "Meta Ads avançado (Facebook, Instagram, Messenger)",
+      "YouTube Ads para autoridade",
+      "25 criativos estáticos + 2 vídeos simples/mês",
+      "Automação básica de nutrição",
+      "Dashboard unificado de métricas"
+    ],
+    "pro_avancado_inclui": [
+      "Todas as plataformas (Google, Meta, LinkedIn, TikTok)",
+      "40 criativos + 4 vídeos profissionais/mês",
+      "BI básico com dashboards avançados",
+      "Automação completa de nutrição",
+      "Treinamento mensal da equipe (2h)",
+      "Funil completo multi-estágio",
+      "Testes A/B sistemáticos"
+    ],
+    "nao_incluido": [
+      "RD Station Marketing (disponível como add-on)",
+      "Treinamento presencial intensivo",
+      "Videomaker dedicado",
+      "BI avançado preditivo",
+      "Consultoria C-Level",
+      "Suporte 24/7"
+    ]
+  },
+  "metodologia_chavi_aplicada": {
+    "campanha": [
+      "Pesquisa aprofundada de mercado e concorrência",
+      "Definição de públicos segmentados",
+      "Planejamento estratégico trimestral",
+      "Criativos baseados em testes de performance",
+      "Copys orientadas por dados de conversão"
+    ],
+    "humanizacao": [
+      "Roteiros de vídeo personalizados",
+      "Curadoria de conteúdo por especialistas",
+      "Técnicas de oratória para o empresário",
+      "Manual de gravação e apresentação",
+      "Vídeos de testemunho e autoridade"
+    ],
+    "anuncios": [
+      "Google Ads com todas as redes",
+      "Meta Ads com segmentação avançada",
+      "YouTube para construção de autoridade",
+      "LinkedIn para B2B (Pro Avançado)",
+      "Remarketing cross-platform"
+    ],
+    "vendas": [
+      "CRM configurado com pipeline estruturado",
+      "Acompanhamento de leads até conversão",
+      "Cadência de follow-up automatizada",
+      "Scripts de abordagem personalizados",
+      "Análise de taxa de conversão por etapa"
+    ],
+    "inteligencia": [
+      "Relatórios semanais com insights",
+      "BI básico com métricas em tempo real",
+      "Análise de ROI por canal e campanha",
+      "Previsões de performance",
+      "Recomendações estratégicas baseadas em dados"
+    ]
+  },
+  "diferenciais_competitivos": {
+    "acompanhamento": "Gestor de projetos dedicado + consultoria semanal",
+    "integracao": "Marketing e vendas trabalhando como sistema único",
+    "escalabilidade": "Estrutura que cresce junto com o cliente",
+    "consultoria": "Abordagem estratégica, não apenas operacional",
+    "metodologia": "CHAVI completa adaptada para PMEs",
+    "resultados": "Foco em crescimento sustentável, não apenas leads"
+  },
+  "processo_implementacao": {
+    "semana_1": [
+      "Onboarding estratégico (2h)",
+      "Análise completa do negócio atual",
+      "Definição de objetivos SMART",
+      "Configuração inicial do CRM"
+    ],
+    "semana_2": [
+      "Pesquisa de mercado e concorrência",
+      "Estruturação do funil de vendas",
+      "Criação das primeiras campanhas",
+      "Desenvolvimento das landing pages"
+    ],
+    "semana_3": [
+      "Ativação das campanhas",
+      "Configuração de tracking avançado",
+      "Primeiros criativos e testes",
+      "Treinamento básico da equipe"
+    ],
+    "acompanhamento_continuo": [
+      "Consultoria semanal estratégica",
+      "Otimizações baseadas em performance",
+      "Relatórios gerenciais detalhados",
+      "Planejamento de próximos passos"
+    ]
+  },
+  "comunicacao_vendas": {
+    "argumentos_chave": [
+      "Google + Meta integrados maximizam seu potencial de crescimento",
+      "Gestor de projetos dedicado trata você como prioridade",
+      "CRM incluso organiza suas vendas para sempre",
+      "Metodologia CHAVI comprovada em 800+ projetos",
+      "Acompanhamento consultivo que acelera resultados"
+    ],
+    "objecoes_comuns": {
+      "preco": "Pro é investimento em estrutura. Cada real se multiplica em previsibilidade e crescimento",
+      "complexidade": "Nossa função é simplificar a complexidade para você. Você foca em vender, nós cuidamos do marketing",
+      "tempo": "Estruturação leva tempo, mas os primeiros resultados aparecem em 30 dias",
+      "necessidade": "Sem estrutura, você sempre dependerá de sorte. Com Pro, você tem previsibilidade"
+    },
+    "momentos_uso": {
+      "upgrade_smart": "Agora que validamos que funciona, vamos estruturar para crescer de verdade",
+      "novo_cliente": "Sua empresa já tem base sólida, precisa de estrutura para acelerar",
+      "concorrencia": "Enquanto concorrentes fazem marketing amador, você terá estratégia profissional"
+    }
+  },
+  "metricas_sucesso": {
+    "kpis_cliente": {
+      "leads_mes": "80-150 leads qualificados/mês",
+      "taxa_conversao_funil": "> 20%",
+      "cpl_medio": "< R$ 60",
+      "roas_target": "4:1",
+      "tempo_fechamento": "< 15 dias"
+    },
+    "kpis_consultoria": {
+      "reunioes_semanais": "100% de aderência",
+      "implementacao_recomendacoes": "> 80%",
+      "nps_cliente": "> 8.5",
+      "taxa_upgrade_prime": "> 20% em 12 meses"
+    }
+  },
+  "jornada_evolucao": {
+    "sinais_upgrade_prime": [
+      "Faturamento consistente > R$ 300k/mês",
+      "Necessidade de BI avançado",
+      "Expansão para múltiplas plataformas",
+      "Necessidade de autoridade de mercado",
+      "Equipe interna de marketing crescendo"
+    ],
+    "momento_ideal_upgrade": "12-18 meses quando estrutura estiver consolidada",
+    "abordagem_upgrade": "Estratégica, focando em liderança de mercado e dominação digital"
+  },
+  "operacao_interna": {
+    "squad_dedicado": "Squad Pro (consultivo e acompanhamento)",
+    "perfil_gestor_projetos": "Pleno/Sênior com experiência em PME",
+    "perfil_consultivo": "Consultor especializado em crescimento",
+    "ferramentas_gestao": ["CRM avançado", "BI básico", "Dashboard unificado"],
+    "cadencia_interna": [
+      "Reunião semanal com cliente",
+      "Review bi-semanal de performance",
+      "Planejamento mensal estratégico",
+      "Review trimestral de resultados"
+    ]
+  },
+  "casos_uso_ideais": [
+    {
+      "setor": "PME estabelecida",
+      "exemplo": "Clínica com 3 unidades",
+      "estrategia": "Funil integrado para cada unidade + autoridade do médico"
+    },
+    {
+      "setor": "E-commerce médio",
+      "exemplo": "Loja online R$ 100k/mês",
+      "estrategia": "Google Shopping + Meta + remarketing avançado"
+    },
+    {
+      "setor": "Franquia",
+      "exemplo": "5-10 unidades regionais",
+      "estrategia": "Campanhas segmentadas + CRM unificado"
+    }
+  ],
+  "add_ons_disponiveis": {
+    "rd_station": {
+      "valor": "+ R$ 997/mês",
+      "incluido": "Setup completo + integração + treinamento"
+    },
+    "treinamento_presencial": {
+      "valor": "R$ 2.500 (único)",
+      "incluido": "8h presencial + material + certificação"
+    },
+    "criativos_premium": {
+      "valor": "+ R$ 1.500/mês",
+      "incluido": "+20 criativos profissionais + 2 vídeos extras"
+    }
+  }
+} 

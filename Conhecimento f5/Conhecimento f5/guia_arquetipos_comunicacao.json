@@ -1,0 +1,196 @@
+{
+  "guia_arquetipos": {
+    "id": "arquetipos_comunicacao_f5_2025",
+    "nome": "Guia de Arquétipos e Comunicação F5 Estratégia",
+    "categoria": "branding_comunicacao",
+    "prioridade": "crítica",
+    "versao": "2025.1",
+    "metadata": {
+      "data_criacao": "2024-12-19",
+      "autor": "F5 Estratégia - Reestruturação",
+      "tags": ["arquetipos", "comunicacao", "tom_voz", "fases", "jornada"],
+      "objetivo": "Padronizar comunicação por arquétipos e fases da jornada",
+      "aplicacao": "campanhas_marketing_vendas_atendimento"
+    }
+  },
+  "arquetipos_base_f5": {
+    "primario_sabio": {
+      "nome": "O Sábio",
+      "caracteristicas": [
+        "Busca conhecimento, entendimento e verdade",
+        "Analítico, confiável, orientado por dados",
+        "Foca em decisões informadas através de inteligência",
+        "Valoriza 'menos achismo, mais dados'",
+        "Guia clientes para resultados baseados em métricas"
+      ],
+      "aplicacao_f5": "Metodologia CHAVI, relatórios, consultoria estratégica",
+      "linguagem": ["dados", "análise", "insights", "evidências", "métricas", "inteligência"]
+    },
+    "secundario_heroi": {
+      "nome": "O Herói",
+      "caracteristicas": [
+        "Determinado, corajoso, supera desafios",
+        "Transforma situações difíceis em vitórias",
+        "Focado em resultados concretos e impacto real",
+        "Enfrenta complexidade para gerar crescimento tangível"
+      ],
+      "aplicacao_f5": "Aceleração de vendas, superação de obstáculos digitais",
+      "linguagem": ["aceleração", "superação", "conquista", "vitória", "transformação", "impacto"]
+    },
+    "terciario_mentor": {
+      "nome": "O Mentor",
+      "caracteristicas": [
+        "Orienta na jornada, compartilha experiência",
+        "Parceiro na escalada, não apenas fornecedor", 
+        "Conhece o caminho por já ter percorrido",
+        "Protege e guia para evitar erros comuns"
+      ],
+      "aplicacao_f5": "Onboarding, evolução Smart→Pro→Prime, Fernando Talks",
+      "linguagem": ["jornada", "experiência", "orientação", "parceria", "evolução", "crescimento"]
+    }
+  },
+  "comunicacao_por_fase": {
+    "fase_f1_smart_iniciacao": {
+      "arquetipo_dominante": "Mentor + Protetor",
+      "tom_voz": "Acolhedor, simples, encorajador",
+      "linguagem_chave": [
+        "começar", "simples", "fácil", "rápido", "sem complicação",
+        "primeiro passo", "validação", "experimentar", "testar"
+      ],
+      "evitar": ["complexo", "estratégico", "longo prazo", "investimento alto"],
+      "mensagem_central": "Vamos começar simples e provar que funciona",
+      "estilo_comunicacao": "Conversa de igual para igual, linguagem cotidiana",
+      "call_to_action": "Quero começar agora",
+      "scripts_exemplo": {
+        "WhatsApp": "Oi [Nome]! 🚀 Suas campanhas já estão ativas. Em breve você vai receber os primeiros contatos!",
+        "email": "Bem-vindo à jornada digital! Vamos fazer acontecer juntos.",
+        "landing": "Marketing digital simples, rápido e que funciona de verdade."
+      }
+    },
+    "fase_f2_smart_validacao": {
+      "arquetipo_dominante": "Mentor + Sábio",
+      "tom_voz": "Orientativo, baseado em primeiros dados",
+      "linguagem_chave": [
+        "validamos", "funciona", "primeiros resultados", "crescer", "expandir",
+        "próximo nível", "estruturar", "otimizar"
+      ],
+      "evitar": ["ainda é cedo", "precisa esperar", "muito complexo"],
+      "mensagem_central": "Agora que validamos, vamos estruturar o crescimento",
+      "estilo_comunicacao": "Consultivo baseado em resultados iniciais",
+      "call_to_action": "Quero acelerar meu crescimento",
+      "scripts_exemplo": {
+        "WhatsApp": "📊 Parabéns! Suas campanhas já geraram [X] leads. Que tal estruturarmos para crescer mais?",
+        "email": "Seus primeiros resultados provam que o digital funciona para você.",
+        "proposta": "Com base nos resultados do Smart, vamos para o próximo nível."
+      }
+    },
+    "fase_f3_pro_consolidacao": {
+      "arquetipo_dominante": "Sábio + Herói",
+      "tom_voz": "Profissional, estratégico, orientado por dados",
+      "linguagem_chave": [
+        "estruturação", "integração", "previsibilidade", "escala", "performance",
+        "otimização", "crescimento sustentável", "funil estruturado"
+      ],
+      "evitar": ["experimental", "teste", "tentativa", "básico"],
+      "mensagem_central": "Estruturando sua empresa para crescimento previsível",
+      "estilo_comunicacao": "Consultoria empresarial, foco em processos",
+      "call_to_action": "Quero estruturar meu crescimento",
+      "scripts_exemplo": {
+        "reunião": "Com base nos dados, identificamos oportunidades de estruturação que podem triplicar seus resultados.",
+        "relatório": "Análise de performance: suas campanhas estão prontas para escala estruturada.",
+        "proposta": "Metodologia CHAVI completa para transformar seu marketing em máquina de crescimento."
+      }
+    },
+    "fase_f4_pro_expansao": {
+      "arquetipo_dominante": "Sábio + Estrategista",
+      "tom_voz": "Estratégico, consultivo, focado em liderança",
+      "linguagem_chave": [
+        "expansão", "liderança", "dominação", "autoridade", "referência",
+        "inovação", "diferenciação", "posicionamento premium"
+      ],
+      "evitar": ["básico", "comum", "igual aos outros", "padrão"],
+      "mensagem_central": "Posicionando sua empresa como líder de mercado",
+      "estilo_comunicacao": "Consultoria estratégica, visão de liderança",
+      "call_to_action": "Quero liderar meu mercado",
+      "scripts_exemplo": {
+        "consultoria": "Chegou o momento de posicionar sua empresa como a referência do setor.",
+        "bi": "Dados mostram que vocês estão prontos para dominar o mercado digitalmente.",
+        "estrategia": "Vamos criar a estratégia que fará vocês serem a referência que outros seguem."
+      }
+    },
+    "fase_f5_prime_lideranca": {
+      "arquetipo_dominante": "Arquiteto + Visionário",
+      "tom_voz": "Executivo, visionário, parceria estratégica",
+      "linguagem_chave": [
+        "parceria estratégica", "dominação digital", "legado", "referência absoluta",
+        "inovação disruptiva", "liderança setorial", "case inspirador"
+      ],
+      "evitar": ["fornecedor", "prestador", "serviço", "cliente"],
+      "mensagem_central": "Parceria para criar legado e dominar digitalmente",
+      "estilo_comunicacao": "CEO-to-CEO, visão de negócio e legacy",
+      "call_to_action": "Quero ser a referência absoluta",
+      "scripts_exemplo": {
+        "ceo_to_ceo": "Fernando aqui. Sua empresa merece ser THE referência do setor. Vamos construir isso juntos.",
+        "estrategica": "Não é sobre marketing, é sobre legacy e como sua empresa será lembrada.",
+        "parceria": "Parceria limitada para transformar sua empresa na inspiração do mercado."
+      }
+    }
+  },
+  "diretrizes_conteudo": {
+    "smart_content": {
+      "formatos": ["Vídeos curtos", "Posts simples", "Depoimentos clientes", "Antes/depois"],
+      "temas": ["Primeiros passos", "Casos similares", "Resultados rápidos", "Superação do medo"],
+      "linguagem": "Simples, direta, sem jargões técnicos",
+      "cta_padrao": "Comece agora", "social_proof": "Mais de 3.000 empresas começaram conosco"
+    },
+    "pro_content": {
+      "formatos": ["Cases detalhados", "Webinars", "E-books", "Comparativos"],
+      "temas": ["Estruturação", "Crescimento", "Previsibilidade", "Otimização"],
+      "linguagem": "Profissional, com dados, consultiva",
+      "cta_padrao": "Estruture seu crescimento",
+      "social_proof": "Cases de empresas que triplicaram vendas"
+    },
+    "prime_content": {
+      "formatos": ["Thought leadership", "Whitepapers", "Webinars executivos", "Research próprio"],
+      "temas": ["Liderança", "Inovação", "Visão de mercado", "Transformação digital"],
+      "linguagem": "Executiva, visionária, estratégica",
+      "cta_padrao": "Lidere seu mercado",
+      "social_proof": "Cases de transformação em líderes de mercado"
+    }
+  },
+  "scripts_fernando_talks": {
+    "abertura_universal": {
+      "arquetipo": "Mentor",
+      "tom": "Acolhedor, explicativo",
+      "estrutura": "Agradecimento → Explicação da jornada → Metáfora da montanha → Convite"
+    },
+    "smart_f1": {
+      "arquetipo": "Mentor + Protetor",
+      "tom": "Encorajador, simplificador",
+      "estrutura": "Identificação da fase → Validação da escolha → Foco no essencial → Próximos passos"
+    },
+    "pro_f3": {
+      "arquetipo": "Sábio + Mentor", 
+      "tom": "Consultivo, estratégico",
+      "estrutura": "Reconhecimento do momento → Dados de oportunidade → Estruturação necessária → Visão de futuro"
+    },
+    "prime_f5": {
+      "arquetipo": "Visionário + Parceiro",
+      "tom": "CEO-to-CEO, estratégico",
+      "estrutura": "Reconhecimento da liderança → Visão de legado → Parceria estratégica → Transformação de mercado"
+    }
+  },
+  "metricas_comunicacao": {
+    "efetividade_por_fase": {
+      "smart": "Taxa de conversão 35-40%, NPS > 8.0, Tempo resposta WhatsApp < 2h",
+      "pro": "Taxa de conversão 25-35%, NPS > 8.5, Aderência consultoria > 90%", 
+      "prime": "Taxa de conversão 45-60%, NPS > 9.0, Satisfação C-Level > 95%"
+    },
+    "kpis_linguagem": {
+      "clareza": "Cliente entende proposta em < 5 min",
+      "relevancia": "Mensagem alinhada com dor específica da fase",
+      "acao": "CTA claro gera conversão imediata",
+      "diferenciacao": "Cliente identifica diferencial único F5"
+    }
+  }
+} 

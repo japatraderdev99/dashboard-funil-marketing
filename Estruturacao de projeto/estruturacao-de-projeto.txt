@@ -1,0 +1,275 @@
+# 🚀 Reportei Analytics Dashboard
+
+**Dashboard Inteligente para Análise de Dados do Reportei**  
+*Desenvolvido pela F5 Estratégia*
+
+## 📋 Visão Geral
+
+O Reportei Analytics Dashboard é uma solução completa e otimizada para coleta, análise e visualização dos dados de redes sociais obtidos através da API do Reportei. O sistema oferece insights estratégicos automatizados para auxiliar na formulação de estratégias de marketing digital.
+
+### 🎯 Características Principais
+
+- ✅ **Coleta Inteligente de Dados**: Sistema adaptativo que explora automaticamente a API do Reportei
+- 🧠 **Análise Estratégica**: Motor de IA que gera insights e recomendações automatizadas
+- 📊 **Dashboard Interativo**: Interface moderna e responsiva com atualizações em tempo real
+- 🔄 **Atualização Automática**: Coleta e análise programadas com cache inteligente
+- 📱 **WebSocket**: Comunicação em tempo real entre servidor e cliente
+- 🛡️ **Segurança**: Implementação robusta com helmet, CORS e validações
+
+## 🏗️ Arquitetura do Sistema
+
+```
+📁 src/
+├── 📄 server.js                 # Servidor principal
+├── 🔧 config/
+│   └── config.js               # Configurações centralizadas
+├── 🚀 services/
+│   ├── reporteiAPI.js          # Comunicação com API do Reportei
+│   ├── dataCollector.js       # Coleta inteligente de dados
+│   └── analyticsEngine.js     # Motor de análise estratégica
+└── 📁 public/
+    ├── index.html              # Interface principal
+    └── js/dashboard.js         # JavaScript do dashboard
+```
+
+## 🚀 Instalação e Configuração
+
+### 1. Pré-requisitos
+- Node.js 16+ 
+- NPM ou Yarn
+- Chave da API do Reportei
+
+### 2. Instalação
+
+```bash
+# Clonar o repositório
+git clone [url-do-repositorio]
+cd reportei-analytics-dashboard
+
+# Instalar dependências
+npm install
+```
+
+### 3. Configuração
+
+Copie o arquivo `.env.example` para `.env` e configure:
+
+```bash
+cp .env.example .env
+```
+
+Edite o arquivo `.env`:
+
+```env
+# Configurações da API do Reportei
+REPORTEI_API_KEY=SUA_CHAVE_API_AQUI
+REPORTEI_BASE_URL=https://app.reportei.com/api
+
+# Configurações do servidor
+PORT=3000
+NODE_ENV=development
+
+# Configurações de cache e análise
+CACHE_DURATION=300000
+ANALYSIS_INTERVAL=3600000
+```
+
+### 4. Execução
+
+```bash
+# Desenvolvimento
+npm run dev
+
+# Produção
+npm start
+```
+
+O dashboard estará disponível em: `http://localhost:3000`
+
+## 📊 Funcionalidades
+
+### 🔍 Coleta de Dados
+- **Exploração Automática**: Sistema inteligente que descobre endpoints disponíveis
+- **Método Adaptativo**: Fallback para coleta alternativa caso endpoints padrão falhem
+- **Cache Inteligente**: Otimização de performance com cache temporal
+- **Múltiplas Redes**: Suporte para Facebook, Instagram, Twitter, LinkedIn, YouTube, TikTok
+
+### 🧠 Análise Estratégica
+- **Insights Automatizados**: Regras inteligentes para identificar oportunidades
+- **Recomendações Priorizadas**: Sugestões estratégicas baseadas em dados
+- **Alertas Inteligentes**: Detecção de anomalias e tendências negativas
+- **Ações Estratégicas**: Planos de ação com prazos e responsáveis
+
+### 📈 Métricas Analisadas
+- **Engajamento**: Likes, comentários, shares, taxa de engajamento
+- **Alcance**: Impressões, reach, visualizações
+- **Crescimento**: Seguidores, following, taxa de crescimento
+- **Performance**: Frequência de posts, melhores horários, tipos de conteúdo
+
+## 🎮 Como Usar
+
+### 1. Acesso ao Dashboard
+Navegue até `http://localhost:3000` para acessar a interface principal.
+
+### 2. Coleta de Dados
+- Clique em **"Coletar Dados"** para iniciar a coleta manual
+- O sistema executará coleta automática a cada hora
+- Use **"Dashboard Completo"** para obter dados + análise
+
+### 3. Análise de Dados
+- Clique em **"Analisar Dados"** para processar informações coletadas
+- Análises automáticas ocorrem a cada 4 horas
+- Insights são gerados em tempo real
+
+### 4. API Endpoints
+
+```bash
+# Status do sistema
+GET /api/status
+
+# Coletar dados
+POST /api/collect
+{
+  "timeRange": "30d",
+  "forceRefresh": true
+}
+
+# Analisar dados
+POST /api/analyze
+
+# Dashboard completo
+GET /api/dashboard
+
+# Limpar cache
+POST /api/cache/clear
+```
+
+## 🔧 Configurações Avançadas
+
+### Cache e Performance
+- **Cache Duration**: Tempo de vida do cache (padrão: 5 minutos)
+- **Analysis Interval**: Intervalo entre análises automáticas (padrão: 1 hora)
+- **Max Posts Per Request**: Limite de posts por requisição (padrão: 100)
+
+### Redes Sociais Suportadas
+O sistema está configurado para trabalhar com:
+- Facebook
+- Instagram  
+- Twitter/X
+- LinkedIn
+- YouTube
+- TikTok
+
+### Automação
+- **Coleta**: A cada hora (0 */1 * * *)
+- **Análise**: A cada 4 horas (0 */4 * * *)
+- **Limpeza**: Diariamente à meia-noite (0 0 * * *)
+
+## 🧠 Motor de Análise
+
+### Regras de Insight
+1. **Posts de Alto Engajamento**: Identifica posts com taxa > 5%
+2. **Consistência de Postagem**: Avalia frequência de publicação
+3. **Base de Audiência**: Analisa tamanho e qualidade da audiência
+
+### Recomendações Estratégicas
+- **Frequência de Posts**: Baseada em benchmark de mercado
+- **Taxa de Engajamento**: Comparação com médias do setor
+- **Diversificação**: Sugestões para expandir presença
+
+### Alertas Inteligentes
+- **Queda de Engajamento**: Detecta reduções > 20%
+- **Perfis Inativos**: Identifica perfis sem posts em 7+ dias
+- **Oportunidades**: Destaca tendências positivas
+
+## 🛡️ Segurança e Boas Práticas
+
+### Segurança
+- Helmet.js para headers de segurança
+- CORS configurado adequadamente
+- Validação de entrada em todas as rotas
+- Rate limiting implícito via cache
+
+### Performance
+- Compressão gzip automática
+- Cache inteligente multi-camada
+- Lazy loading de componentes
+- WebSocket para atualizações eficientes
+
+### Monitoramento
+- Logs detalhados de todas as operações
+- Status de conexão em tempo real
+- Métricas de qualidade de dados
+- Alertas automáticos de erro
+
+## 🐛 Troubleshooting
+
+### Problemas Comuns
+
+**1. Erro de Conexão com API**
+```bash
+❌ Response Error: 401 Unauthorized
+```
+- Verificar se a chave da API está correta
+- Confirmar se a URL base está correta
+- Validar permissões da chave na plataforma Reportei
+
+**2. Dados Não Carregam**
+```bash
+⚠️ Nenhum perfil encontrado
+```
+- O sistema tentará método alternativo automaticamente
+- Verificar se há perfis conectados no Reportei
+- Consultar logs para endpoints específicos
+
+**3. Cache Não Atualiza**
+```bash
+📋 Usando dados do cache...
+```
+- Use `forceRefresh: true` na requisição
+- Ou limpe o cache via interface
+- Cache expira automaticamente em 5 minutos
+
+### Debug e Logs
+
+Para debug detalhado, consulte:
+- Console do navegador (F12)
+- Logs do servidor no terminal
+- Endpoint `/api/debug/raw-data`
+
+## 🤝 Contribuição
+
+### Estrutura de Desenvolvimento
+1. Fork o projeto
+2. Crie uma branch para sua feature
+3. Faça commit das mudanças
+4. Push para a branch
+5. Abra um Pull Request
+
+### Padrões de Código
+- ESLint para JavaScript
+- Prettier para formatação
+- Comentários descritivos em português
+- Logs estruturados com emojis
+
+## 📝 Licença
+
+Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+
+## 👥 Equipe
+
+**F5 Estratégia - Agência de Marketing Digital**
+- Desenvolvimento: Equipe de Tecnologia
+- Estratégia: Equipe de Social Media
+- Cliente: Reportei Integration
+
+## 📞 Suporte
+
+Para suporte técnico ou dúvidas:
+- 📧 Email: [email-de-suporte]
+- 💬 Slack: [canal-do-projeto]
+- 📚 Documentação: [url-da-documentacao]
+
+---
+
+**🚀 Pronto para revolucionar sua análise de redes sociais com dados inteligentes do Reportei!** 

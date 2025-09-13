@@ -1,0 +1,235 @@
+{
+  "produto": {
+    "id": "produto_prime_estrategico",
+    "nome": "F5 Prime - Parceria Estratégica",
+    "categoria": "produtos_f5",
+    "prioridade": "máxima",
+    "versao": "2025.1",
+    "metadata": {
+      "data_criacao": "2024-12-19",
+      "autor": "F5 Estratégia - Reestruturação",
+      "tags": ["prime", "premium", "estrategico", "lideranca", "parceria"],
+      "objetivo": "Dominação digital e liderança de mercado",
+      "publico_alvo": "empresarios_estrategicos_consolidados"
+    }
+  },
+  "posicionamento_produto": {
+    "conceito_principal": "Parceria estratégica para dominação digital",
+    "proposta_valor": "Atua como extensão da diretoria, oferecendo soluções avançadas que posicionam empresas consolidadas como líderes de mercado através de dominação digital",
+    "diferencial_unico": "Acesso direto ao CEO F5 + BI proprietário + metodologia CHAVI para liderança",
+    "promessa_central": "Dominação digital do mercado e posicionamento como case de referência",
+    "posicionamento_vs_concorrencia": "Parceria, não fornecimento. Extensão estratégica, não apenas agência"
+  },
+  "investimento_estrutura": {
+    "prime_base": {
+      "valor": "R$ 12.997/mês",
+      "publico": "Faturamento > R$ 300k/mês",
+      "investimento_minimo_midia": "R$ 8.000/mês",
+      "limite_clientes": "Máximo 50 clientes simultâneos"
+    },
+    "prime_premium": {
+      "valor": "A partir de R$ 19.997/mês",
+      "publico": "Faturamento > R$ 1MM/mês",
+      "investimento_minimo_midia": "R$ 15.000/mês",
+      "limite_clientes": "Máximo 25 clientes simultâneos"
+    }
+  },
+  "escopo_premium_incluso": {
+    "ecosistema_completo": [
+      "Google Ads enterprise (todas as redes)",
+      "Meta Ads premium com representante dedicado",
+      "YouTube para autoridade e thought leadership",
+      "LinkedIn premium B2B",
+      "TikTok para descoberta e tendências",
+      "Email marketing avançado integrado"
+    ],
+    "ferramentas_proprietarias": [
+      "RD Station Marketing completo configurado",
+      "BI proprietário F5 em tempo real",
+      "Dashboards executivos personalizados",
+      "Relatórios preditivos e forecasting",
+      "Automação multi-canal avançada",
+      "Sistema de atribuição proprietário"
+    ],
+    "servicos_exclusivos": [
+      "WhatsApp direto CEO Fernando Machado",
+      "Consultoria estratégica C-Level semanal (2h)",
+      "Gestor de conta sênior dedicado",
+      "Treinamento personalizado equipe interna",
+      "Criativos ilimitados + videomaker dedicado",
+      "Suporte prioritário 24/7"
+    ],
+    "conteudo_premium": [
+      "40+ criativos profissionais mensais",
+      "8+ vídeos profissionais mensais",
+      "Thought leadership content",
+      "Cases e whitepapers personalizados",
+      "Webinars exclusivos",
+      "Materiais de autoridade setorial"
+    ]
+  },
+  "metodologia_chavi_avancada": {
+    "campanha_enterprise": [
+      "Research competitivo completo trimestral",
+      "Inteligência de mercado e tendências",
+      "Planejamento estratégico semestral",
+      "Testes A/B sistemáticos avançados",
+      "Otimização baseada em machine learning"
+    ],
+    "humanizacao_lideranca": [
+      "Personal branding do CEO/fundador",
+      "Thought leadership positioning",
+      "Speaking opportunities e PR",
+      "Autoridade setorial e mercado",
+      "Networking estratégico digital"
+    ],
+    "anuncios_dominacao": [
+      "Todas as plataformas integradas",
+      "Campanhas de share of voice",
+      "Domínio de palavras-chave estratégicas",
+      "Campanhas de marca e autoridade",
+      "Remarketing cross-device avançado"
+    ],
+    "vendas_enterprise": [
+      "CRM enterprise completamente customizado",
+      "Sales enablement completo",
+      "Automação de vendas complexa",
+      "Account-based marketing (ABM)",
+      "Customer success programático"
+    ],
+    "inteligencia_preditiva": [
+      "BI avançado com AI/ML",
+      "Forecasting de vendas precisos",
+      "Análise preditiva de comportamento",
+      "ROI attribution modeling",
+      "Market intelligence contínua"
+    ]
+  },
+  "diferenciais_exclusivos": {
+    "acesso_ceo": "WhatsApp direto com Fernando Machado para decisões estratégicas",
+    "limite_exclusivo": "Máximo 50 clientes Prime para garantir excelência",
+    "bi_proprietario": "Dashboards e relatórios desenvolvidos especificamente",
+    "equipe_dedicada": "Squad sênior exclusivo com mínimo 5 anos experiência",
+    "consultoria_clevel": "Consultoria estratégica CEO-to-CEO",
+    "inovacao_antecipada": "Acesso antecipado a novas tecnologias"
+  },
+  "processo_onboarding_executivo": {
+    "semana_1": [
+      "Reunião estratégica C-Level (4h)",
+      "Diagnóstico completo 360° do negócio",
+      "Definição de OKRs estratégicos",
+      "Mapeamento de stakeholders internos"
+    ],
+    "semana_2": [
+      "Research competitivo aprofundado",
+      "Análise de posicionamento atual vs ideal",
+      "Estruturação do roadmap estratégico",
+      "Configuração inicial do ecossistema"
+    ],
+    "semana_3": [
+      "Implementação das ferramentas avançadas",
+      "Treinamento da equipe interna",
+      "Ativação das primeiras campanhas",
+      "Setup do BI proprietário"
+    ],
+    "acompanhamento_executivo": [
+      "Consultoria C-Level semanal",
+      "Review estratégico quinzenal",
+      "Board meeting mensal com resultados",
+      "Planejamento estratégico trimestral"
+    ]
+  },
+  "comunicacao_vendas_clevel": {
+    "argumentos_estrategicos": [
+      "Ecossistema que funciona como extensão da sua diretoria",
+      "BI proprietário para decisões estratégicas em tempo real",
+      "Acesso direto ao CEO F5 para alinhamento executivo",
+      "Transformação em case de referência que inspira o mercado",
+      "ROI que vai além do financeiro: posicionamento e liderança"
+    ],
+    "objecoes_executivas": {
+      "investimento": "Prime é investimento em liderança de mercado. ROI inclui posicionamento, autoridade e dominação",
+      "exclusividade": "Atendemos poucos clientes Prime justamente para garantir excelência estratégica",
+      "diferenciacao": "Não é fornecimento, é parceria. Não vendemos serviços, co-criamos dominação",
+      "resultados": "No Prime você não busca resultados, busca se tornar a referência que define o mercado"
+    },
+    "momento_vendas": {
+      "ceo_to_ceo": "De CEO para CEO: sua empresa merece ser a referência do setor",
+      "visao_estrategica": "Não é sobre marketing, é sobre legacy e liderança de mercado",
+      "exclusividade": "Vaga limitada para parceria estratégica com acesso direto ao CEO"
+    }
+  },
+  "kpis_estrategicos": {
+    "dominacao_mercado": {
+      "share_of_voice": "> 40% nas palavras-chave estratégicas",
+      "brand_awareness": "+300% em 12 meses",
+      "thought_leadership": "Top 3 referências do setor",
+      "organic_growth": "+500% tráfego orgânico"
+    },
+    "performance_comercial": {
+      "leads_executivos": "50-100 leads enterprise/mês",
+      "conversao_enterprise": "> 30%",
+      "ticket_medio": "+200% vs mercado",
+      "roas_enterprise": "> 8:1"
+    },
+    "indicadores_lideranca": {
+      "mencoes_imprensa": "> 10 matérias/trimestre",
+      "speaking_opportunities": "> 5 eventos/ano",
+      "case_studies": "Virar case F5 em 18 meses",
+      "industry_awards": "Reconhecimento setorial"
+    }
+  },
+  "jornada_case_f5": {
+    "fase_implementacao": "0-90 dias: Estruturação completa e primeiros resultados",
+    "fase_aceleracao": "90-180 dias: Crescimento acelerado e posicionamento",
+    "fase_dominacao": "180-365 dias: Liderança de mercado estabelecida",
+    "fase_referencia": "12+ meses: Case F5 que inspira outros empresários"
+  },
+  "criterios_qualificacao_rigorosos": {
+    "obrigatorios": [
+      "Faturamento mensal > R$ 300k comprovado",
+      "Equipe > 15 funcionários",
+      "CEO/Fundador como decisor final",
+      "Visão de longo prazo (12+ meses)",
+      "Orçamento marketing > R$ 8k/mês",
+      "Ambição de liderança setorial"
+    ],
+    "preferenciais": [
+      "Marca já reconhecida regionalmente",
+      "Experiência com agências premium",
+      "Equipe interna de marketing estruturada",
+      "Cultura data-driven",
+      "Histórico de investimento em inovação"
+    ],
+    "eliminatorios": [
+      "Busca por preço baixo",
+      "Foco apenas em volume de leads",
+      "Expectativa de resultados em < 30 dias",
+      "Resistência a mudanças estruturais",
+      "Micro-gestão de campanhas"
+    ]
+  },
+  "operacao_premium": {
+    "equipe_dedicada": [
+      "Account Director (sênior 8+ anos)",
+      "Strategic Consultant (especialista C-Level)",
+      "Performance Manager (especialista enterprise)",
+      "Creative Director (para criativos premium)",
+      "Data Scientist (para BI avançado)"
+    ],
+    "infraestrutura_exclusiva": [
+      "Slack dedicado com resposta < 1h",
+      "Dashboards personalizados em tempo real",
+      "Relatórios executivos semanais",
+      "Access a ferramentas enterprise",
+      "Prioridade absoluta em todos os processos"
+    ]
+  },
+  "roadmap_inovacao": {
+    "ia_marketing": "Implementação de AI para otimização automática",
+    "voice_commerce": "Preparação para marketing por voz",
+    "metaverso": "Estratégias de marca no metaverso",
+    "web3": "Marketing blockchain e NFTs",
+    "predictive_analytics": "IA preditiva para forecasting"
+  }
+} 

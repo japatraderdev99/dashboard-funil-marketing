@@ -1,0 +1,174 @@
+{
+  "persona": {
+    "id": "persona_pro_crescimento",
+    "nome": "Empresário Pro - Em Crescimento Estruturado",
+    "categoria": "posicionamento_marca",
+    "prioridade": "alta",
+    "versao": "2025.1",
+    "metadata": {
+      "data_criacao": "2024-12-19",
+      "autor": "F5 Estratégia - Reestruturação",
+      "tags": ["pro", "crescimento", "google_meta", "estruturacao", "fase_f2_f4"],
+      "publico_alvo": "empresarios_crescimento",
+      "jornada_ideal": "F2_validacao → F3_consolidacao → F4_expansao"
+    }
+  },
+  "perfil_demografico": {
+    "idade": "30-45 anos",
+    "cargo": "Sócio/Gerente PME",
+    "estrutura_empresa": "5-15 funcionários",
+    "faturamento_mensal": "R$ 50.000 - R$ 300.000",
+    "investimento_marketing": "R$ 2.000 - R$ 5.000/mês",
+    "tipo_negocio": "PME estabelecida, franquias, e-commerce médio",
+    "localizacao": "Capitais e cidades médias",
+    "escolaridade": "Superior completo a pós-graduação"
+  },
+  "perfil_comportamental": {
+    "urgencia": "Crescimento sustentável (60-90 dias)",
+    "estilo_decisao": "Analítico, baseado em dados e cases",
+    "canais_pesquisa": "Google, LinkedIn, indicações profissionais",
+    "horario_ativo": "Comercial e início da noite",
+    "dispositivo_principal": "Desktop e mobile",
+    "nivel_conhecimento_digital": "Intermediário a avançado",
+    "resistencias": ["Soluções genéricas", "Falta de acompanhamento", "ROI não comprovado"]
+  },
+  "dores_principais": {
+    "financeiras": [
+      "Dificuldade para escalar sem perder controle",
+      "Investimento em marketing sem retorno previsível",
+      "Margem sendo pressionada pela concorrência",
+      "Necessidade de diversificar canais de receita",
+      "Fluxo de caixa irregular limitando investimentos"
+    ],
+    "operacionais": [
+      "Marketing inconsistente gerando resultados instáveis",
+      "Falta de integração entre marketing e vendas",
+      "Processos manuais que não acompanham o crescimento",
+      "Equipe sobrecarregada sem especialização",
+      "Dificuldade para medir ROI real das ações"
+    ],
+    "digitais": [
+      "Campanhas sem estratégia definida",
+      "Ferramentas subutilizadas ou mal configuradas",
+      "Falta de funil de vendas estruturado",
+      "Leads de baixa qualidade",
+      "Ausência de nutrição de prospects"
+    ],
+    "competitivas": [
+      "Concorrentes com marketing mais profissional",
+      "Dificuldade para se posicionar como autoridade",
+      "Perda de market share para players maiores",
+      "Falta de diferenciação clara no mercado"
+    ]
+  },
+  "posicionamento_f5": {
+    "proposta_valor": "A F5 estrutura e acelera o crescimento de PMEs através de marketing digital integrado, combinando Google e Meta com processos consultivos que geram previsibilidade e escala sustentável",
+    "diferencial_principal": "Metodologia CHAVI completa com foco em estruturação do funil e acompanhamento consultivo especializado",
+    "promessa_core": "Crescimento previsível e sustentável em 60 dias com funil estruturado",
+    "tom_comunicacao": "Profissional, consultivo, orientado por resultados",
+    "arquetipo_aplicado": "Sábio + Mentor"
+  },
+  "comunicacao_estrategica": {
+    "linguagem": {
+      "palavras_chave": ["estruturação", "previsibilidade", "escala", "consultivo", "integração", "performance"],
+      "evitar": ["complexo demais", "genérico", "experimental", "sem acompanhamento"],
+      "tom": "Profissional, consultivo, orientado a negócios",
+      "estilo": "Conversa entre pares empresariais, foco em resultados"
+    },
+    "argumentos_venda": [
+      "Google + Meta trabalhando de forma integrada maximiza seus resultados",
+      "Metodologia CHAVI comprovada em mais de 800 projetos",
+      "Acompanhamento consultivo que trata você como parceiro",
+      "CRM integrado para nunca mais perder oportunidades",
+      "Relatórios que mostram exatamente de onde vem cada real"
+    ],
+    "objecoes_principais": {
+      "preco": "O Pro não é gasto, é investimento em estrutura. Cada real investido se multiplica em previsibilidade de vendas",
+      "confianca": "Cases como Italinea e Oral Unic João Pessoa provam que funciona para empresas no seu estágio",
+      "resultados": "Com Google + Meta você atinge quem procura E quem precisa descobrir seu produto",
+      "urgencia": "Estruturação leva tempo, mas os primeiros resultados aparecem em 30 dias"
+    }
+  },
+  "jornada_evolucao": {
+    "fase_atual": "F2/F3 - Validação/Consolidação",
+    "objetivo_imediato": "Estruturar funil de vendas e criar previsibilidade",
+    "marcos_evolucao": {
+      "30_dias": "Campanhas Google + Meta ativas e otimizadas",
+      "60_dias": "Funil estruturado gerando leads qualificados",
+      "90_dias": "Processo de vendas previsível e repetível",
+      "180_dias": "Pronto para Prime ou expansão avançada (F4→F5)"
+    },
+    "sinais_upgrade": [
+      "Faturamento acima de R$ 300k/mês consistente",
+      "Necessidade de BI avançado e métricas complexas",
+      "Expansão para múltiplas plataformas (LinkedIn, YouTube)",
+      "Estruturação de autoridade e liderança de mercado",
+      "Necessidade de treinamento de equipe comercial"
+    ]
+  },
+  "cases_inspiracao": [
+    {
+      "empresa": "Italinea Móveis",
+      "resultado": "136 leads com CPL R$ 1,60",
+      "aprendizado": "Estruturação do funil transforma qualidade dos leads"
+    },
+    {
+      "empresa": "Oral Unic João Pessoa",
+      "resultado": "Crescimento 280% em procedimentos/mês",
+      "aprendizado": "Google + Meta criam demanda e capturam intenção"
+    },
+    {
+      "empresa": "Rizo Odontologia",
+      "resultado": "De 80 para 280 procedimentos/mês",
+      "aprendizado": "Acompanhamento consultivo acelera resultados"
+    }
+  ],
+  "produtos_recomendados": {
+    "pro_consolidado": {
+      "valor": "R$ 4.497/mês",
+      "foco": "Google + Meta + YouTube",
+      "publico": "Faturamento R$ 50-150k/mês",
+      "diferenciais": ["25 criativos/mês", "Gestor de projetos", "CRM configurado"]
+    },
+    "pro_avancado": {
+      "valor": "R$ 6.997/mês", 
+      "foco": "Todas plataformas + BI básico",
+      "publico": "Faturamento R$ 150-300k/mês",
+      "diferenciais": ["40 criativos/mês", "Automação", "Treinamento mensal"]
+    }
+  },
+  "diretrizes_campanhas": {
+    "canais_principais": ["Google Ads", "Meta Ads", "YouTube", "LinkedIn (B2B)", "Email Marketing"],
+    "tipos_conteudo": [
+      "Cases de sucesso detalhados",
+      "Webinars sobre estruturação de funil",
+      "E-books de estratégias avançadas",
+      "Comparativos de metodologias",
+      "Vídeos técnicos do Fernando"
+    ],
+    "cta_principal": "Quero estruturar meu crescimento",
+    "urgencia": "Vagas limitadas para acompanhamento consultivo",
+    "social_proof": "Cases de empresas similares que triplicaram vendas"
+  },
+  "kpis_sucesso": {
+    "comercial": {
+      "taxa_conversao_esperada": "25-35%",
+      "ciclo_vendas": "7-14 dias",
+      "ticket_medio": "R$ 4.497 - R$ 6.997",
+      "churn_meta": "<5% em 90 dias"
+    },
+    "cliente": {
+      "tempo_implementacao": "10-15 dias",
+      "estruturacao_funil": "30 dias",
+      "roi_positivo": "60 dias",
+      "satisfacao_nps": ">8.5"
+    }
+  },
+  "diferenciais_competitivos": {
+    "metodologia": "CHAVI completa com 5 pilares integrados",
+    "acompanhamento": "Gestor de projetos dedicado + consultoria semanal",
+    "ferramentas": "CRM + automação + relatórios avançados inclusos",
+    "integracao": "Marketing e vendas trabalhando como um sistema único",
+    "evolucao": "Jornada clara de crescimento até se tornar case de sucesso"
+  }
+} 

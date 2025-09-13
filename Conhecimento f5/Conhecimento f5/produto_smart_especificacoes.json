@@ -1,0 +1,193 @@
+{
+  "produto": {
+    "id": "produto_smart_google_meta",
+    "nome": "F5 Smart - Produto de Entrada Digital",
+    "categoria": "produtos_f5",
+    "prioridade": "alta",
+    "versao": "2025.1",
+    "metadata": {
+      "data_criacao": "2024-12-19",
+      "autor": "F5 Estratégia - Reestruturação",
+      "tags": ["smart", "entrada", "google_ads", "meta_ads", "simplicidade"],
+      "objetivo": "Porta de entrada e validação do marketing digital",
+      "publico_alvo": "pequenos_empresarios_iniciantes"
+    }
+  },
+  "posicionamento_produto": {
+    "conceito_principal": "Simplicidade que funciona",
+    "proposta_valor": "Torna o marketing digital simples, rápido e acessível para pequenos empresários que precisam de resultados imediatos sem complicação",
+    "diferencial_unico": "Implementação em 5 dias + suporte humanizado via WhatsApp",
+    "promessa_central": "Primeiros leads em 1 semana, ROI visível em 30 dias",
+    "posicionamento_vs_concorrencia": "Mais simples que agências tradicionais, mais eficaz que ferramentas DIY"
+  },
+  "variantes_produto": {
+    "smart_google": {
+      "valor": "R$ 1.497/mês",
+      "foco": "Google Ads (pesquisa + display)",
+      "justificativa": "Máxima conversão com menor complexidade",
+      "investimento_minimo_midia": "R$ 1.500/mês",
+      "tempo_implementacao": "5 dias úteis"
+    },
+    "smart_meta": {
+      "valor": "R$ 1.897/mês", 
+      "foco": "Meta Ads (Facebook + Instagram)",
+      "justificativa": "Descoberta de demanda para produtos visuais",
+      "pre_requisito": "Social media ativa obrigatória",
+      "investimento_minimo_midia": "R$ 2.000/mês"
+    },
+    "smart_validacao": {
+      "valor": "R$ 2.497/mês",
+      "foco": "Google + Meta básico integrado",
+      "justificativa": "Para quem quer testar ambos os canais",
+      "publico": "Faturamento R$ 15-50k/mês em crescimento"
+    }
+  },
+  "escopo_detalhado": {
+    "incluido_sempre": [
+      "Setup completo das campanhas em 5 dias",
+      "Configuração de conversões e tracking",
+      "10 criativos básicos (estáticos) por mês",
+      "1 landing page simples e responsiva", 
+      "Consultoria via WhatsApp (horário comercial)",
+      "Relatórios semanais automatizados",
+      "1 otimização de campanha por semana",
+      "Suporte técnico prioritário Smart"
+    ],
+    "google_ads_especificos": [
+      "Campanhas de pesquisa (palavras-chave principais)",
+      "Display network (remarketing básico)",
+      "YouTube Ads (vídeo simples se fornecido)",
+      "Google Shopping (se e-commerce)",
+      "Configuração Google Analytics e Tag Manager"
+    ],
+    "meta_ads_especificos": [
+      "Campanhas Facebook e Instagram",
+      "Pixel de conversão configurado",
+      "Públicos personalizados básicos",
+      "Campanhas de remarketing",
+      "Stories e feed otimizados"
+    ],
+    "nao_incluido": [
+      "CRM avançado (apenas planilha de controle)",
+      "Automação de email marketing",
+      "Criativos em vídeo profissionais",
+      "Múltiplas landing pages",
+      "Relatórios personalizados",
+      "Treinamento presencial de equipe"
+    ]
+  },
+  "diferenciais_competitivos": {
+    "velocidade": "Implementação em 5 dias vs 15-30 dias do mercado",
+    "simplicidade": "Foco em uma ferramenta que funciona vs complexidade desnecessária",
+    "acessibilidade": "Preço de entrada vs tickets altos tradicionais",
+    "humanizacao": "Atendimento via WhatsApp vs sistemas complexos",
+    "metodologia": "CHAVI adaptada para iniciantes vs métodos genéricos",
+    "transparencia": "Relatórios claros e objetivos vs dashboards complexos"
+  },
+  "processo_implementacao": {
+    "dia_1": [
+      "Onboarding via videochamada (30min)",
+      "Coleta de materiais e briefing",
+      "Definição de objetivos e KPIs",
+      "Acesso às ferramentas necessárias"
+    ],
+    "dia_2_3": [
+      "Pesquisa de palavras-chave/audiências",
+      "Criação das campanhas iniciais",
+      "Setup de tracking e conversões",
+      "Preparação dos primeiros criativos"
+    ],
+    "dia_4": [
+      "Criação/otimização da landing page",
+      "Testes de funcionamento completo",
+      "Configuração de relatórios",
+      "Aprovação final do cliente"
+    ],
+    "dia_5": [
+      "Ativação das campanhas",
+      "Monitoramento inicial",
+      "Entrega de credenciais e acessos",
+      "Primeira sessão de otimização"
+    ]
+  },
+  "comunicacao_vendas": {
+    "argumentos_chave": [
+      "Google Ads é onde seu cliente procura quando quer comprar",
+      "Implementação mais rápida do mercado (5 dias)",
+      "Suporte humano via WhatsApp, sem burocracia",
+      "Metodologia testada em 3000+ empresas",
+      "Preço acessível para testar se funciona"
+    ],
+    "objecoes_comuns": {
+      "preco": "R$ 1.497 dividido por 30 dias são R$ 50/dia. Menos que um almoço para ter leads todos os dias",
+      "confianca": "Comece simples conosco. Se funcionar, evoluímos juntos. Se não funcionar, pelo menos não perdeu muito",
+      "complexidade": "É exatamente o contrário: simplificamos tudo para você focar só em vender",
+      "resultados": "Google Ads só cobra quando alguém clica interessado. É o marketing mais garantido que existe"
+    },
+    "scripts_whatsapp": {
+      "boas_vindas": "Oi [Nome]! 🚀 Acabei de ativar suas campanhas no Google. Em breve você vai começar a receber os primeiros contatos!",
+      "primeiro_lead": "🎉 Parabéns! Chegou seu primeiro lead via Google Ads. Já conseguiu entrar em contato?",
+      "otimizacao": "📊 Análise semanal: suas campanhas estão performando bem. Vou fazer alguns ajustes para melhorar ainda mais."
+    }
+  },
+  "metricas_sucesso": {
+    "kpis_cliente": {
+      "leads_mes": "30-50 leads qualificados/mês",
+      "cpl_meta": "< R$ 80 (depende do setor)",
+      "taxa_conversao_lp": "> 3%",
+      "roas_minimo": "3:1 (R$ 3 retorno para cada R$ 1 investido)"
+    },
+    "kpis_internos": {
+      "tempo_implementacao": "5 dias úteis máximo",
+      "tempo_resposta_whatsapp": "< 2 horas úteis",
+      "nps_cliente": "> 8.0",
+      "taxa_upgrade": "> 15% em 6 meses"
+    }
+  },
+  "jornada_evolucao": {
+    "sinais_upgrade_pro": [
+      "Solicita mais de 10 criativos/mês",
+      "Quer expandir para outras plataformas",
+      "Precisa de CRM ou automação",
+      "Consegue investir > R$ 3k/mês total",
+      "Equipe comercial crescendo"
+    ],
+    "momento_ideal_upgrade": "90-180 dias quando ROI estiver comprovado",
+    "abordagem_upgrade": "Consultiva, mostrando oportunidades perdidas sem estrutura maior"
+  },
+  "operacao_interna": {
+    "squad_dedicado": "Squad Smart (implementação rápida e volume)",
+    "perfil_gestor": "Júnior/Pleno especializado em simplicidade",
+    "ferramentas_gestao": ["Planilha de controle", "WhatsApp Business", "Google Analytics"],
+    "templates_padronizados": [
+      "Campanhas Google Ads por setor",
+      "Landing pages por tipo de negócio", 
+      "Criativos básicos por nicho",
+      "Scripts de WhatsApp"
+    ]
+  },
+  "casos_uso_ideais": [
+    {
+      "setor": "Serviços locais",
+      "exemplo": "Dentista, contador, advogado",
+      "estrategia": "Google Ads local + landing page para agendamento"
+    },
+    {
+      "setor": "E-commerce pequeno",
+      "exemplo": "Loja online iniciante",
+      "estrategia": "Google Shopping + Meta para descoberta"
+    },
+    {
+      "setor": "Prestador de serviços",
+      "exemplo": "Jardinagem, reforma, beleza",
+      "estrategia": "Google Ads + WhatsApp direto"
+    }
+  ],
+  "limitacoes_conscientes": [
+    "Não é para empresas que precisam de soluções complexas",
+    "Não inclui estratégias de marca ou autoridade",
+    "Foco em performance direta, não em awareness",
+    "Suporte limitado ao horário comercial",
+    "Criativos básicos, não premium"
+  ]
+} 
